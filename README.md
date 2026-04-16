@@ -1,6 +1,6 @@
 Тестовый мини  проект по написанию автотестов:
 
-1. Тест на создание, запуск driver и проверку корректности (url, title), c добавлением opts= Options. URL:"https://www.selenium.dev/"
+1. Тест на создание, запуск driver и проверку корректности (url, title), c добавлением opts = Options. URL:"https://www.selenium.dev/"
 
 2. Тест на создание фикстуры для driver, driver_mobile - файл conftest.py
 
