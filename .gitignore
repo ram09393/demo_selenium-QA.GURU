@@ -11,4 +11,4 @@ htmlcov/
 .idea/
 .vscode/
 .env
-.idea/
+*.pyc
